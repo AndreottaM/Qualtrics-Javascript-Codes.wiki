@@ -1,11 +1,11 @@
 # Wiki Conents
 This wiki will detail some strategies to implementing JavaScript code in a Qualtrics environment. This wiki contains information on:
 
-1. [General advice for running experiments and advanced survey methodologies in Qualtrics](Advice-general.md)
-2. [Advice for adding custom JavaScript and HTML code](Advice-JS.md)
-3. [The Implicit Association Test, an example of an advanced methodology being implemented in Qualtrics](IAT.md)
-4. [Miscellaneous resources for implementing JavaScript code in Qualtrics](miscwebsites.md)
-5. [Miscellaneous resources for implementing the Q methodology in Qualtrics, using JavaScript](Qmethodology.md)
+1. General advice for running experiments and advanced survey methodologies in Qualtrics
+2. Advice for adding custom JavaScript and HTML code
+3. The Implicit Association Test, an example of an advanced methodology being implemented in Qualtrics
+4. Miscellaneous resources for implementing JavaScript code in Qualtrics
+5. Miscellaneous resources for implementing the Q methodology in Qualtrics, using JavaScript
 
 # Running JavaScript in Qualtrics
 
